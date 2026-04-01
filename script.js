@@ -15,7 +15,7 @@ for (let i = 0; i < Math.ceil(window.innerHeight / square_size) * 40; i+=1) {
         result_html += square_html
     }
 }
-
+//comment
 container.innerHTML = result_html
 
 let squares = document.querySelectorAll('.square')
